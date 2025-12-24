@@ -60,9 +60,13 @@ GET /products/:id
 PUT /products/:id
 DELETE /products/:id
 
-## Pengujian
-Pengujian API dilakukan menggunakan Postman dengan mencoba seluruh endpoint CRUD.
-Screenshot hasil pengujian disertakan pada repository.
+## Testing
+Testing dilakukan menggunakan Postman dengan mencoba:
+Create data
+Read data (list & detail)
+Update data
+Delete data
+Bukti pengujian berupa screenshot disertakan dalam repository.
 
 ## Kesimpulan
 REST API berhasil dijalankan dan seluruh fitur CRUD berfungsi dengan baik sesuai dengan kebutuhan tugas.
